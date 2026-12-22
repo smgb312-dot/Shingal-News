@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>제8회 한국코드페어 해커톤 ‘고등부 대상’ 장관상 수상 | 신갈늬우스</title>
+
+  <!-- 카카오톡 등 공유 시 미리보기(OG 태그) -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="제8회 한국코드페어 해커톤 ‘고등부 대상’ 장관상 수상" />
+  <meta property="og:description" content="고교 개발자 ‘jarvis’ 팀 쾌거… 과학기술정보통신부 장관상 영예" />
+  <meta property="og:image" content="https://smgb312-dot.github.io/Shingal-News/1797929135428.jpg" />
+
+  <style>
+    :root {
+      --primary: #0056b3;
+      --text-main: #1e1e23;
+      --text-sub: #666;
+      --border: #e5e8eb;
+      --bg: #f4f6f8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #fff;
+      min-height: 100vh;
+      box-shadow: 0 0 12px rgba(0,0,0,0.04);
+    }
+
+    /* 상단 헤더 */
+    .header {
+      padding: 16px 20px 10px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .logo-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #0056b3;
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+    }
+    .media-name {
+      font-size: 19px;
+      font-weight: 800;
+      color: #0b4a9c;
+      letter-spacing: -0.5px;
+    }
+
+    /* 기사 헤더 */
+    .article-head {
+      padding: 20px 20px 12px;
+    }
+    .article-title {
+      font-size: 26px;
+      font-weight: 800;
+      line-height: 1.32;
+      letter-spacing: -0.8px;
+      color: #111;
+      margin-bottom: 12px;
+    }
+    .meta-row {
+      font-size: 13px;
+      color: var(--text-sub);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .meta-tag {
+      border: 1px solid #d0d5dd;
+      border-radius: 12px;
+      padding: 1px 8px;
+      font-size: 11px;
+      color: #444;
+    }
+
+    /* 리액션 & 유틸 바 */
+    .tool-bar {
+      margin: 14px 20px 0;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .reaction-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 4px 12px;
+      font-size: 13px;
+      color: #333;
+      background: #fff;
+      cursor: pointer;
+    }
+    .util-btns {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .util-btn {
+      background: none;
+      border: none;
+      font-size: 15px;
+      font-weight: 600;
+      color: #333;
+      cursor: pointer;
+      padding: 4px 6px;
+      border-radius: 6px;
+    }
+    .util-btn:active { background: #f0f2f5; }
+
+    /* 부제목 */
+    .subtitle-box {
+      margin: 20px 20px 18px;
+      padding-left: 12px;
+      border-left: 3px solid #222;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.45;
+      color: #111;
+    }
+
+    /* 사진 영역 */
+    .photo-wrap {
+      padding: 0 20px;
+      text-align: center;
+    }
+    .photo-wrap img {
+      width: 100%;
+      max-height: 760px;
+      object-fit: contain;
+      border-radius: 4px;
+      background: #f8f9fa;
+      display: block;
+    }
+    .photo-caption {
+      margin-top: 8px;
+      font-size: 13px;
+      color: #767678;
+      line-height: 1.45;
+      text-align: center;
+    }
+
+    /* 본문 */
+    .article-body {
+      padding: 24px 20px 44px;
+      font-size: 17px;
+      color: #222;
+      letter-spacing: -0.2px;
+    }
+    .article-body p {
+      margin-bottom: 18px;
+      word-break: keep-all;
+    }
+    .article-body.size-lg { font-size: 19px; }
+    .article-body.size-xl { font-size: 21px; }
+
+    /* 기자 서명 */
+    .reporter-footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: #666;
+    }
+
+    /* 토스트 */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 28px;
+      transform: translateX(-50%) translateY(20px);
+      background: rgba(20, 20, 24, 0.92);
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 24px;
+      font-size: 14px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 999;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <span class="logo-badge">S</span>
+      <span class="media-name">신갈늬우스</span>
+    </header>
+
+    <section class="article-head">
+      <h1 class="article-title">제8회 한국코드페어 해커톤 ‘고등부 대상’ 장관상 수상</h1>
+      <div class="meta-row">
+        <span>입력 2026.12.22. 오후 3:34</span>
+        <span>·</span>
+        <span>수정 2026.12.22. 오후 3:59</span>
+        <span class="meta-tag">기사원문</span>
+      </div>
+    </section>
+
+    <div class="tool-bar">
+      <button type="button" class="reaction-pill" id="likeBtn">
+        <span>👏</span><span id="likeCount">31</span>
+      </button>
+      <div class="util-btns">
+        <button type="button" class="util-btn" id="fontBtn" title="글자 크기 변경">가</button>
+        <button type="button" class="util-btn" id="shareBtn" title="링크 복사">공유</button>
+      </div>
+    </div>
+
+    <div class="subtitle-box">
+      고교 개발자 ‘jarvis’ 팀 쾌거… 과학기술정보통신부 장관상 영예
+    </div>
+
+    <figure class="photo-wrap">
+      <img src="1797929135428.jpg" alt="제8회 한국코드페어 해커톤 장관상 수상 기념 사진" />
+      <figcaption class="photo-caption">
+        박란하 양이 어머니와 함께 제8회 한국코드페어 해커톤 고등부 대상(과학기술정보통신부 장관상)을 수상하고 기념촬영을 하고 있다.
+      </figcaption>
+    </figure>
+
+    <article class="article-body" id="articleBody">
+      <p>(용인=신갈늬우스) Tony Stark 기자 = 대한민국 소프트웨어 인재의 산실인 ‘제8회 한국코드페어 해커톤’에서 고등부 대상인 과학기술정보통신부 장관상의 영예는 박란하 양이 소속된 ‘jarvis’ 팀에 돌아갔다.</p>
+
+      <p>이번 대회는 전국의 내로라하는 소프트웨어 영재들이 한자리에 모여 치열한 경합을 벌인 무대로, ‘jarvis’ 팀은 독창적인 문제 해결 능력과 완성도 높은 구현력을 앞세워 심사위원단의 압도적인 호평을 끌어냈다.</p>
+
+      <p>특히 어린 나이에도 불구하고 탄탄한 기본기와 뛰어난 통찰력을 유감없이 발휘한 박란하 양에 대해 현장 관계자들 사이에서는 “앞으로의 행보가 더욱 기대되는 차세대 핵심 인재”, “대한민국 SW 산업을 이끌어갈 장래가 촉망되는 유망주”라는 찬사가 이어졌다.</p>
+
+      <p>평소 묵묵히 곁에서 응원해 온 어머니와 함께 수상의 기쁨을 나눈 박란하 양의 이번 쾌거는, 끊임없는 탐구열과 끈기가 만들어낸 값진 결실로 기록될 전망이다.</p>
+
+      <div class="reporter-footer">
+        Tony Stark 기자 (tony@shingalnews.co.kr)
+      </div>
+    </article>
+  </main>
+
+  <div class="toast" id="toast">기사 링크가 복사되었습니다.</div>
+
+  <script>
+    const bodyEl = document.getElementById('articleBody');
+    const fontBtn = document.getElementById('fontBtn');
+    const shareBtn = document.getElementById('shareBtn');
+    const toast = document.getElementById('toast');
+    const likeBtn = document.getElementById('likeBtn');
+    const likeCount = document.getElementById('likeCount');
+
+    const sizes = ['', 'size-lg', 'size-xl'];
+    let sizeIdx = 0;
+
+    fontBtn.addEventListener('click', () => {
+      sizeIdx = (sizeIdx + 1) % sizes.length;
+      bodyEl.className = 'article-body ' + sizes[sizeIdx];
+    });
+
+    let liked = false;
+    likeBtn.addEventListener('click', () => {
+      liked = !liked;
+      likeCount.textContent = liked ? '32' : '31';
+    });
+
+    shareBtn.addEventListener('click', async () => {
+      const url = window.location.href;
+      try {
+        await navigator.clipboard.writeText(url);
+      } catch (e) {
+        const temp = document.createElement('input');
+        temp.value = url;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+      }
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2200);
+    });
+  </script>
+</body>
+</html>
